@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Michael Voss</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0d0f14;
+      --surface: #161820;
+      --border: #2a2d3a;
+      --text: #e8eaf0;
+      --muted: #8b90a0;
+      --accent: #4f8ef7;
+      --accent2: #7c3aed;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 60px 24px 80px;
+    }
+
+    header {
+      margin-bottom: 56px;
+    }
+
+    .name {
+      font-size: clamp(2rem, 6vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      font-size: 1.05rem;
+      color: var(--muted);
+    }
+
+    section {
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    p {
+      color: #c8cad4;
+      margin-bottom: 14px;
+      font-size: 1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+    }
+
+    .card-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .card-sub {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .chip {
+      background: #1e2130;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 32px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="name">Michael Voss</div>
+      <div class="tagline">Builder · Sports Tech · Software & Systems</div>
+    </header>
+
+    <section>
+      <h2>About</h2>
+      <p>
+        I build things that work under pressure — timing systems, live graphics, and software platforms for sporting events around the world. I'm drawn to the intersection of sport and technology: the moment where a race finishes and the system needs to get it right, instantly, in front of thousands of people.
+      </p>
+      <p>
+        When I'm not behind a laptop, I'm probably on a BMX track. I've raced internationally and competed at the Pumptrack World Championships. Sport isn't just the industry I work in — it's part of how I live.
+      </p>
+    </section>
+
+    <section>
+      <h2>Work</h2>
+      <div class="card">
+        <div class="card-title">Symax Software Solutions — Head of Operations & Development</div>
+        <div class="card-sub">2022 – present</div>
+        <p style="margin-top: 12px; margin-bottom: 0;">
+          Co-founded and lead development at Symax, a software company specialising in live event timing and graphics for cycling and action sports. We've delivered systems for UCI World Championships, national championships across Europe, and events on four continents. Our platform is hardware-agnostic, cloud-based, and built for the real demands of race day.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Highlights</h2>
+      <div class="card">
+        <div class="card-title">UCI Pumptrack World Championships</div>
+        <div class="card-sub">Live graphics system · 2022 – present</div>
+      </div>
+      <div class="card">
+        <div class="card-title">UCI World Championships Switzerland 2024</div>
+        <div class="card-sub">Official graphics · contracted by Swisstiming</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Events across Europe, USA, Asia & Africa</div>
+        <div class="card-sub">Timing & graphics for road cycling, cyclocross, criterium, and action sports</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Stack & Interests</h2>
+      <div class="chips">
+        <span class="chip">TypeScript</span>
+        <span class="chip">Node.js</span>
+        <span class="chip">Cloud architecture</span>
+        <span class="chip">Real-time systems</span>
+        <span class="chip">Live graphics</span>
+        <span class="chip">BMX racing</span>
+        <span class="chip">Pumptrack</span>
+        <span class="chip">Cycling</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>Based in the Netherlands &mdash; <a href="mailto:michael.voss@symaxsoftware.com">michael.voss@symaxsoftware.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
